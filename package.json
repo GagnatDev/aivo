@@ -2,9 +2,9 @@
   "name": "aivo",
   "private": true,
   "version": "0.0.1",
-  "packageManager": "pnpm@12.24.0",
+  "packageManager": "pnpm@12.26.0",
   "engines": {
-    "node": ">=24.22.3 <25"
+    "node": ">=24.23.0 <25"
   },
   "scripts": {
     "dev": "pnpm -r --parallel run dev",
