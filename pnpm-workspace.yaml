@@ -17,5 +17,9 @@ overrides:
   # Discord.js 14 stays on undici 6. 6.29.2 fixes GHSA-fgj4-8x8v-fqhm,
   # GHSA-h5rf-4xrf-76mc, and GHSA-5p8q-mfqp-v63m.
   '@discordjs/rest>undici': ^6.29.2
-  # GHSA-3g3m-2fjr-6pw4 and GHSA-qxr8-q827-836c. Also pulls minimatch >=11 (GHSA-g3hv-75wg-m249).
-  'glob@>=9.0.0 <14.0.2': 14.0.9
+  # GHSA-3g3m-2fjr-6pw4, GHSA-qxr8-q827-836c, GHSA-ph72-6qx5-m2gq, and
+  # GHSA-w4g8-mp59-hhc3. 14.0.9 has no backport for the December 2026 glob
+  # advisories; 15.0.20 is the latest 15.x past the 24h release-age gate and
+  # patches both currently reported advisories. Also pulls minimatch >=11
+  # (GHSA-g3hv-75wg-m249).
+  'glob@>=9.0.0': 15.0.20
